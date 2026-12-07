@@ -1,0 +1,30 @@
+# Bilibili credentials & login QR code (NEVER commit)
+bili_auth.json
+bili_login_qr.png
+*auth*.json
+*.cookie
+
+# Exported playlists, match caches, previews & sync states
+playlist.json
+playlist.csv
+playlist.txt
+match_results.json
+match_preview.csv
+collect_state.json
+*.tmp
+
+# Python & environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
